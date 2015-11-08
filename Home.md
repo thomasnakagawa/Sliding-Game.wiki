@@ -1,0 +1,2 @@
+Welcome to the Sliding-Game wiki!
+Hi, this is a fun project of mine. It is a game where you navigate a character around a puzzle to reach the end. There are two main folders for the project, one that has the game and the other that has the level editor for the game. Both are made with Gamemaker Studio.
